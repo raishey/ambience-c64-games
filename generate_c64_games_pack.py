@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 15 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 17 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -32,6 +32,11 @@ Takes the 15 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Fort Apocalypse (C64) (v1.4.0): classic C64 capture, nearest-neighbour
   scaling, centered on solid side strips in the colour of its dark surround
   (its top-left pixel), like the classic Bruce Lee capture.
+- Archon (v1.5.0): modern retro scene, same Lanczos + mirrored, softened
+  side strips as scenes 1-6.
+- Archon (C64) (v1.5.0): classic C64 capture, nearest-neighbour scaling,
+  centered on solid side strips in the colour of its dark surround (its
+  top-left pixel), like the classic Fort Apocalypse capture.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -68,6 +73,8 @@ THEMES = [
     dict(slug="c64-beach-head-fortress-modern", displayName="Beach-Head: Fortress", src="beach-head/04b-beach-head-fortress-modern.png", hl="#FF9F1C", ts="2026-12-25T09:30:00"),
     dict(slug="c64-fort-apocalypse", displayName="Fort Apocalypse", src="fort-apocalypse/02-fort-apocalypse-modern.png", hl="#B79BE0", ts="2026-12-25T14:40:00"),
     dict(slug="c64-fort-apocalypse-classic", displayName="Fort Apocalypse (C64)", src="fort-apocalypse/01-fort-apocalypse-classic.png", hl="#A397FF", pixel=True, sides="corner", ts="2026-12-25T14:40:00"),
+    dict(slug="c64-archon", displayName="Archon", src="archon/02-archon-modern.png", hl="#F2D685", ts="2026-12-25T15:05:00"),
+    dict(slug="c64-archon-classic", displayName="Archon (C64)", src="archon/01-archon-classic.png", hl="#E3E76E", pixel=True, sides="corner", ts="2026-12-25T15:05:00"),
 ]
 
 

@@ -1,0 +1,16 @@
+{
+    "displayName": "Archon",
+    "wallpaper": "c64-archon.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFF2D685",
+    "secondaryHighlightColor": "#FFAE9A60",
+    "highlightBackgroundColor": "#FF665A3A",
+    "highlightDimmerColor": "#FF443C28",
+    "overlayBackgroundColor": "#FF010104",
+    "backgroundGlowColor": "#FF85764B",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T15:05:00"
+}
