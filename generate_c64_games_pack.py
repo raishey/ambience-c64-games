@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 23 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 25 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -52,6 +52,11 @@ Takes the 23 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Karateka (C64) (v1.8.0): classic C64 capture, nearest-neighbour scaling,
   centered on solid side strips in the colour of its dark surround (its
   top-left pixel), like the classic Raid over Moscow capture.
+- Commando (v1.9.0): modern retro scene, same Lanczos + mirrored, softened
+  side strips as scenes 1-6.
+- Commando (C64) (v1.9.0): classic C64 capture, nearest-neighbour scaling,
+  centered on solid side strips in the colour of its dark surround (its
+  top-left pixel), like the classic Karateka capture.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -96,6 +101,8 @@ THEMES = [
     dict(slug="c64-raid-over-moscow-classic", displayName="Raid over Moscow (C64)", src="raid-over-moscow/01-raid-over-moscow-classic.png", hl="#3931A5", pixel=True, sides="corner", ts="2026-12-25T15:30:00"),
     dict(slug="c64-karateka", displayName="Karateka", src="karateka/02-karateka-modern.png", hl="#D7CDD6", ts="2026-12-25T15:40:00"),
     dict(slug="c64-karateka-classic", displayName="Karateka (C64)", src="karateka/01-karateka-classic.png", hl="#7F7DF4", pixel=True, sides="corner", ts="2026-12-25T15:40:00"),
+    dict(slug="c64-commando", displayName="Commando", src="commando/02-commando-modern.png", hl="#3C39A9", ts="2026-12-25T16:05:00"),
+    dict(slug="c64-commando-classic", displayName="Commando (C64)", src="commando/01-commando-classic.png", hl="#838383", pixel=True, sides="corner", ts="2026-12-25T16:05:00"),
 ]
 
 

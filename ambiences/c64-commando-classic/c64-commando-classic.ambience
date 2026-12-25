@@ -1,0 +1,16 @@
+{
+    "displayName": "Commando (C64)",
+    "wallpaper": "c64-commando-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FF838383",
+    "secondaryHighlightColor": "#FF5E5E5E",
+    "highlightBackgroundColor": "#FF373737",
+    "highlightDimmerColor": "#FF252525",
+    "overlayBackgroundColor": "#FF000000",
+    "backgroundGlowColor": "#FF484848",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T16:05:00"
+}
