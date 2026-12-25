@@ -1,5 +1,5 @@
 Name:       ambience-c64-games
-Version:    1.6.0
+Version:    1.7.0
 Release:    1
 Summary:    C64 Games ambience pack for Sailfish OS (Callback 8020)
 License:    MIT
@@ -7,7 +7,7 @@ BuildArch:  noarch
 URL:        https://github.com/raishey/ambience-c64-games
 
 %description
-C64 Games ambience pack: 19 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bruce Lee (C64), Bubble Bobble, Turrican, Jumpman, Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions, Fort Apocalypse in modern retro and classic C64 versions, Archon in modern retro and classic C64 versions, and Pitstop in modern retro and classic C64 versions).
+C64 Games ambience pack: 21 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bruce Lee (C64), Bubble Bobble, Turrican, Jumpman, Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions, Fort Apocalypse in modern retro and classic C64 versions, Archon in modern retro and classic C64 versions, Pitstop in modern retro and classic C64 versions, and Raid over Moscow in modern retro and classic C64 versions).
 Pure data, self-contained, no extra dependencies. Installs the ambience
 bundles to /usr/share/ambience/ and a hidden CallRack version marker to
 /usr/share/applications/ambience-c64-games.desktop (NoDisplay=true, no launcher icon).
@@ -31,6 +31,11 @@ systemctl-user restart ambienced.service || :
 /usr/share/applications/ambience-c64-games.desktop
 
 %changelog
+* Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.7.0-1
+- Add Raid over Moscow, the modern retro scene (accent #D0BE68).
+- Add Raid over Moscow (C64), the classic C64 capture (21 ambiences total).
+- Bump hidden CallRack version marker X-CallRack-Version to 1.7.0.
+
 * Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.6.0-1
 - Add Pitstop, the modern retro scene (accent #D9BE6C).
 - Add Pitstop (C64), the classic C64 capture (19 ambiences total).

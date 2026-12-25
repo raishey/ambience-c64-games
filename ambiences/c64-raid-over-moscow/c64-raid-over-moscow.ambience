@@ -1,0 +1,16 @@
+{
+    "displayName": "Raid over Moscow",
+    "wallpaper": "c64-raid-over-moscow.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFD0BE68",
+    "secondaryHighlightColor": "#FF96894B",
+    "highlightBackgroundColor": "#FF58502E",
+    "highlightDimmerColor": "#FF3B3620",
+    "overlayBackgroundColor": "#FF010105",
+    "backgroundGlowColor": "#FF73693B",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T15:30:00"
+}
