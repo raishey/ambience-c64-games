@@ -1,0 +1,16 @@
+{
+    "displayName": "Pitstop",
+    "wallpaper": "c64-pitstop.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFD9BE6C",
+    "secondaryHighlightColor": "#FF9C894E",
+    "highlightBackgroundColor": "#FF5C5234",
+    "highlightDimmerColor": "#FF3E3726",
+    "overlayBackgroundColor": "#FF01030B",
+    "backgroundGlowColor": "#FF786A40",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T15:20:00"
+}
