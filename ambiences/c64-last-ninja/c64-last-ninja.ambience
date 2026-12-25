@@ -1,0 +1,16 @@
+{
+    "displayName": "The Last Ninja",
+    "wallpaper": "c64-last-ninja.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFFF3B30",
+    "secondaryHighlightColor": "#FFB82A23",
+    "highlightBackgroundColor": "#FF6B1A17",
+    "highlightDimmerColor": "#FF481211",
+    "overlayBackgroundColor": "#FF000104",
+    "backgroundGlowColor": "#FF8C211C",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T09:00:00"
+}

@@ -1,0 +1,16 @@
+{
+    "displayName": "Boulder Dash",
+    "wallpaper": "c64-boulder-dash.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFFFD166",
+    "secondaryHighlightColor": "#FFB89649",
+    "highlightBackgroundColor": "#FF6E5B2E",
+    "highlightDimmerColor": "#FF4B3E20",
+    "overlayBackgroundColor": "#FF050505",
+    "backgroundGlowColor": "#FF8E753A",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T09:00:00"
+}
