@@ -1,0 +1,16 @@
+{
+    "displayName": "Bruce Lee (C64)",
+    "wallpaper": "c64-bruce-lee-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFFFFF8C",
+    "secondaryHighlightColor": "#FFB8B865",
+    "highlightBackgroundColor": "#FF6B6B3B",
+    "highlightDimmerColor": "#FF474727",
+    "overlayBackgroundColor": "#FF000000",
+    "backgroundGlowColor": "#FF8C8C4D",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T14:05:00"
+}

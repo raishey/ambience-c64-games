@@ -3,14 +3,14 @@
     "wallpaper": "c64-bruce-lee.jpg",
     "primaryColor": "#FFFFFFFF",
     "secondaryColor": "#B0FFFFFF",
-    "highlightColor": "#FF4CD964",
-    "secondaryHighlightColor": "#FF379C48",
-    "highlightBackgroundColor": "#FF205C2B",
-    "highlightDimmerColor": "#FF163E1E",
-    "overlayBackgroundColor": "#FF010102",
-    "backgroundGlowColor": "#FF2A7838",
+    "highlightColor": "#FFF3C343",
+    "secondaryHighlightColor": "#FFAF8C30",
+    "highlightBackgroundColor": "#FF6A5624",
+    "highlightDimmerColor": "#FF493B1D",
+    "overlayBackgroundColor": "#FF07070E",
+    "backgroundGlowColor": "#FF896E2B",
     "colorScheme": "lightondark",
     "favorite": true,
     "version": 3,
-    "timestamp": "2026-12-25T09:00:00"
+    "timestamp": "2026-12-25T14:05:00"
 }

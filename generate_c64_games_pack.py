@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 12 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 13 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -22,6 +22,11 @@ Takes the 12 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Boulder Dash (C64) (v1.2.0): classic C64 capture, nearest-neighbour scaling,
   centered on solid side strips in the colour of its dark espresso surround
   (its top-left pixel), like the classic Beach-Head captures.
+- Bruce Lee (v1.3.0): the modern retro version replaces the original painted
+  scene, using the same Lanczos + mirrored, softened side strips.
+- Bruce Lee (C64) (v1.3.0): classic C64 capture, nearest-neighbour scaling,
+  centered on solid side strips in the colour of its dark surround (its
+  top-left pixel), like the classic Boulder Dash capture.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -47,7 +52,8 @@ THEMES = [
     dict(slug="c64-last-ninja", displayName="The Last Ninja", src="02-last-ninja.png", hl="#FF3B30"),
     dict(slug="c64-boulder-dash", displayName="Boulder Dash", src="boulder-dash/02-boulder-dash-modern.png", hl="#EEDFCA", ts="2026-12-25T09:41:00"),
     dict(slug="c64-boulder-dash-classic", displayName="Boulder Dash (C64)", src="boulder-dash/01-boulder-dash-classic.png", hl="#FFFF8F", pixel=True, sides="corner", ts="2026-12-25T09:41:00"),
-    dict(slug="c64-bruce-lee", displayName="Bruce Lee", src="04-bruce-lee.png", hl="#4CD964"),
+    dict(slug="c64-bruce-lee", displayName="Bruce Lee", src="bruce-lee/02-bruce-lee-modern.png", hl="#F3C343", ts="2026-12-25T14:05:00"),
+    dict(slug="c64-bruce-lee-classic", displayName="Bruce Lee (C64)", src="bruce-lee/01-bruce-lee-classic.png", hl="#FFFF8C", pixel=True, sides="corner", ts="2026-12-25T14:05:00"),
     dict(slug="c64-bubble-bobble", displayName="Bubble Bobble", src="05-bubble-bobble.png", hl="#38D9FF"),
     dict(slug="c64-turrican", displayName="Turrican", src="06-turrican.png", hl="#FF6B00"),
     dict(slug="c64-jumpman", displayName="Jumpman", src="07-jumpman-c64.png", hl="#66CC33", pixel=True),

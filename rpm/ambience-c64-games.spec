@@ -1,5 +1,5 @@
 Name:       ambience-c64-games
-Version:    1.2.0
+Version:    1.3.0
 Release:    1
 Summary:    C64 Games ambience pack for Sailfish OS (Callback 8020)
 License:    MIT
@@ -7,7 +7,7 @@ BuildArch:  noarch
 URL:        https://github.com/raishey/ambience-c64-games
 
 %description
-C64 Games ambience pack: 12 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bubble Bobble, Turrican, Jumpman, and Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions).
+C64 Games ambience pack: 13 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bruce Lee (C64), Bubble Bobble, Turrican, Jumpman, and Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions).
 Pure data, self-contained, no extra dependencies. Installs the ambience
 bundles to /usr/share/ambience/ and a hidden CallRack version marker to
 /usr/share/applications/ambience-c64-games.desktop (NoDisplay=true, no launcher icon).
@@ -31,6 +31,11 @@ systemctl-user restart ambienced.service || :
 /usr/share/applications/ambience-c64-games.desktop
 
 %changelog
+* Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.3.0-1
+- Replace the Bruce Lee artwork with the modern retro Bruce Lee scene (accent #F3C343).
+- Add Bruce Lee (C64), the classic C64 capture (13 ambiences total).
+- Bump hidden CallRack version marker X-CallRack-Version to 1.3.0.
+
 * Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.2.0-1
 - Replace the Boulder Dash artwork with the modern retro Boulder Dash scene (accent #EEDFCA).
 - Add Boulder Dash (C64), the classic C64 capture (12 ambiences total).
