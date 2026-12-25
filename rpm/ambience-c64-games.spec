@@ -1,5 +1,5 @@
 Name:       ambience-c64-games
-Version:    1.9.0
+Version:    1.10.0
 Release:    1
 Summary:    C64 Games ambience pack for Sailfish OS (Callback 8020)
 License:    MIT
@@ -7,7 +7,7 @@ BuildArch:  noarch
 URL:        https://github.com/raishey/ambience-c64-games
 
 %description
-C64 Games ambience pack: 25 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bruce Lee (C64), Bubble Bobble, Turrican, Jumpman, Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions, Fort Apocalypse in modern retro and classic C64 versions, Archon in modern retro and classic C64 versions, Pitstop in modern retro and classic C64 versions, Raid over Moscow in modern retro and classic C64 versions, Karateka in modern retro and classic C64 versions, and Commando in modern retro and classic C64 versions).
+C64 Games ambience pack: 24 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Boulder Dash (C64), Bruce Lee, Bruce Lee (C64), Bubble Bobble, Turrican, Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions, Fort Apocalypse in modern retro and classic C64 versions, Archon in modern retro and classic C64 versions, Pitstop in modern retro and classic C64 versions, Raid over Moscow in modern retro and classic C64 versions, Karateka in modern retro and classic C64 versions, and Commando in modern retro and classic C64 versions).
 Pure data, self-contained, no extra dependencies. Installs the ambience
 bundles to /usr/share/ambience/ and a hidden CallRack version marker to
 /usr/share/applications/ambience-c64-games.desktop (NoDisplay=true, no launcher icon).
@@ -31,6 +31,10 @@ systemctl-user restart ambienced.service || :
 /usr/share/applications/ambience-c64-games.desktop
 
 %changelog
+* Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.10.0-1
+- Remove the Jumpman ambience (c64-jumpman) (24 ambiences total).
+- Bump hidden CallRack version marker X-CallRack-Version to 1.10.0.
+
 * Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.9.0-1
 - Add Commando, the modern retro scene (accent #3C39A9).
 - Add Commando (C64), the classic C64 capture (25 ambiences total).

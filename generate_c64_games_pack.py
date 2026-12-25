@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 25 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 24 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -11,9 +11,6 @@ Takes the 25 selected 3:4 (864x1152) C64 game scene images, scales each to
   in the Retro Computing pack, so the side strips blend seamlessly during
   parallax/carousel swipes while the full 3:4 artwork shows uncropped on the
   480x640 Callback 8020.
-- Scene 7 (Jumpman): nearest-neighbour scaling to keep the 1983 C64 pixel art
-  razor sharp, centered on pure #000000 side strips (the artwork background
-  is pure black).
 - Scenes 8-9 (Beach-Head classic C64 captures): nearest-neighbour scaling to
   keep the 1983 C64 pixel art crisp, centered on solid side strips in the
   colour of the image's dark surround (its top-left pixel).
@@ -86,7 +83,6 @@ THEMES = [
     dict(slug="c64-bruce-lee-classic", displayName="Bruce Lee (C64)", src="bruce-lee/01-bruce-lee-classic.png", hl="#FFFF8C", pixel=True, sides="corner", ts="2026-12-25T14:05:00"),
     dict(slug="c64-bubble-bobble", displayName="Bubble Bobble", src="05-bubble-bobble.png", hl="#38D9FF"),
     dict(slug="c64-turrican", displayName="Turrican", src="06-turrican.png", hl="#FF6B00"),
-    dict(slug="c64-jumpman", displayName="Jumpman", src="07-jumpman-c64.png", hl="#66CC33", pixel=True),
     dict(slug="c64-beach-head-aa-classic", displayName="Beach-Head: Air Attack (C64)", src="beach-head/01-beach-head-anti-aircraft.png", hl="#84C5CC", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-fortress-classic", displayName="Beach-Head: Fortress (C64)", src="beach-head/04-beach-head-fortress.png", hl="#D5DF7C", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-aa-modern", displayName="Beach-Head: Air Attack", src="beach-head/01b-beach-head-anti-aircraft-modern.png", hl="#00E5FF", ts="2026-12-25T09:30:00"),
@@ -165,7 +161,7 @@ def derive(hl, art):
     lum = art.mean(axis=2)
     sel = lum.reshape(-1) < np.percentile(lum, 25)
     if not sel.any():
-        # mostly-black pixel art (Jumpman): the strict comparison can be empty
+        # mostly-black pixel art: the strict comparison can be empty
         sel = lum.reshape(-1) <= np.percentile(lum, 25)
     dark = art.reshape(-1, 3)[sel].mean(axis=0)
     overlay = dark * 0.55
