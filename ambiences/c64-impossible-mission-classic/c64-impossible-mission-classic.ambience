@@ -1,0 +1,16 @@
+{
+    "displayName": "Impossible Mission (C64)",
+    "wallpaper": "c64-impossible-mission-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FF7CD3CD",
+    "secondaryHighlightColor": "#FF599894",
+    "highlightBackgroundColor": "#FF345956",
+    "highlightDimmerColor": "#FF233B39",
+    "overlayBackgroundColor": "#FF000000",
+    "backgroundGlowColor": "#FF447471",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T16:21:00"
+}

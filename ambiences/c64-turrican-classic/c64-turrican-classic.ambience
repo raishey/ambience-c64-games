@@ -1,0 +1,16 @@
+{
+    "displayName": "Turrican (C64)",
+    "wallpaper": "c64-turrican-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FF3C39A9",
+    "secondaryHighlightColor": "#FF2B297A",
+    "highlightBackgroundColor": "#FF191847",
+    "highlightDimmerColor": "#FF11102F",
+    "overlayBackgroundColor": "#FF000000",
+    "backgroundGlowColor": "#FF211F5D",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T16:21:00"
+}

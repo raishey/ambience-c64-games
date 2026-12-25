@@ -1,0 +1,16 @@
+{
+    "displayName": "Bubble Bobble (C64)",
+    "wallpaper": "c64-bubble-bobble-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFE3E76E",
+    "secondaryHighlightColor": "#FFA3A64F",
+    "highlightBackgroundColor": "#FF5F612E",
+    "highlightDimmerColor": "#FF40411F",
+    "overlayBackgroundColor": "#FF000000",
+    "backgroundGlowColor": "#FF7D7F3C",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T16:21:00"
+}

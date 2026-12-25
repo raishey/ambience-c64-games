@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 24 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 28 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -54,6 +54,11 @@ Takes the 24 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Commando (C64) (v1.9.0): classic C64 capture, nearest-neighbour scaling,
   centered on solid side strips in the colour of its dark surround (its
   top-left pixel), like the classic Karateka capture.
+- Impossible Mission (C64), The Last Ninja (C64), Bubble Bobble (C64) and
+  Turrican (C64) (v1.11.0): classic C64 captures, nearest-neighbour scaling,
+  centered on solid side strips in the colour of their dark surround (their
+  top-left pixel), like the classic Commando capture. Each is listed right
+  after its modern retro scene, so all 14 pairs are grouped together.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -76,13 +81,17 @@ TS = "2026-12-25T09:00:00"
 
 THEMES = [
     dict(slug="c64-impossible-mission", displayName="Impossible Mission", src="01-impossible-mission.png", hl="#00E5FF"),
+    dict(slug="c64-impossible-mission-classic", displayName="Impossible Mission (C64)", src="impossible-mission/01-impossible-mission-classic.png", hl="#7CD3CD", pixel=True, sides="corner", ts="2026-12-25T16:21:00"),
     dict(slug="c64-last-ninja", displayName="The Last Ninja", src="02-last-ninja.png", hl="#FF3B30"),
+    dict(slug="c64-last-ninja-classic", displayName="The Last Ninja (C64)", src="last-ninja/01-last-ninja-classic.png", hl="#AFF8A6", pixel=True, sides="corner", ts="2026-12-25T16:21:00"),
     dict(slug="c64-boulder-dash", displayName="Boulder Dash", src="boulder-dash/02-boulder-dash-modern.png", hl="#EEDFCA", ts="2026-12-25T09:41:00"),
     dict(slug="c64-boulder-dash-classic", displayName="Boulder Dash (C64)", src="boulder-dash/01-boulder-dash-classic.png", hl="#FFFF8F", pixel=True, sides="corner", ts="2026-12-25T09:41:00"),
     dict(slug="c64-bruce-lee", displayName="Bruce Lee", src="bruce-lee/02-bruce-lee-modern.png", hl="#F3C343", ts="2026-12-25T14:05:00"),
     dict(slug="c64-bruce-lee-classic", displayName="Bruce Lee (C64)", src="bruce-lee/01-bruce-lee-classic.png", hl="#FFFF8C", pixel=True, sides="corner", ts="2026-12-25T14:05:00"),
     dict(slug="c64-bubble-bobble", displayName="Bubble Bobble", src="05-bubble-bobble.png", hl="#38D9FF"),
+    dict(slug="c64-bubble-bobble-classic", displayName="Bubble Bobble (C64)", src="bubble-bobble/01-bubble-bobble-classic.png", hl="#E3E76E", pixel=True, sides="corner", ts="2026-12-25T16:21:00"),
     dict(slug="c64-turrican", displayName="Turrican", src="06-turrican.png", hl="#FF6B00"),
+    dict(slug="c64-turrican-classic", displayName="Turrican (C64)", src="turrican/01-turrican-classic.png", hl="#3C39A9", pixel=True, sides="corner", ts="2026-12-25T16:21:00"),
     dict(slug="c64-beach-head-aa-classic", displayName="Beach-Head: Air Attack (C64)", src="beach-head/01-beach-head-anti-aircraft.png", hl="#84C5CC", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-fortress-classic", displayName="Beach-Head: Fortress (C64)", src="beach-head/04-beach-head-fortress.png", hl="#D5DF7C", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-aa-modern", displayName="Beach-Head: Air Attack", src="beach-head/01b-beach-head-anti-aircraft-modern.png", hl="#00E5FF", ts="2026-12-25T09:30:00"),
