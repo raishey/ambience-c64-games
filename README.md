@@ -1,19 +1,20 @@
 # C64 Games Ambiences
 
-Eleven dark Sailfish OS ambiences inspired by iconic Commodore 64 games: Impossible Mission, The Last Ninja, Boulder Dash, Bruce Lee, Bubble Bobble, Turrican and Jumpman (the last drawn in the style of the original 1983 C64 graphics), plus Beach-Head Air Attack and Fortress, each in both the classic 1983 C64 graphics and a modern retro version.
+Twelve dark Sailfish OS ambiences inspired by iconic Commodore 64 games: Impossible Mission, The Last Ninja, Bruce Lee, Bubble Bobble, Turrican and Jumpman (the last drawn in the style of the original 1983 C64 graphics), plus Boulder Dash and Beach-Head Air Attack and Fortress, each in both the classic 1983 C64 graphics and a modern retro version.
 
 This is a standalone, architecture-independent (`noarch`) Sailfish OS ambience
 pack for the **Commodore Callback 8020**. Starting with Callback Scenes 0.5.0,
 the [Callback Scenes](https://github.com/raishey/callback-scenes) app no longer
 ships scenes, and scene packs are installed separately.
 
-## Included ambiences (11)
+## Included ambiences (12)
 
 | Ambience | Slug | Accent (highlight) color |
 |---|---|---|
 | Impossible Mission | `c64-impossible-mission` | `#00E5FF` |
 | The Last Ninja | `c64-last-ninja` | `#FF3B30` |
-| Boulder Dash | `c64-boulder-dash` | `#FFD166` |
+| Boulder Dash | `c64-boulder-dash` | `#EEDFCA` |
+| Boulder Dash (C64) | `c64-boulder-dash-classic` | `#FFFF8F` |
 | Bruce Lee | `c64-bruce-lee` | `#4CD964` |
 | Bubble Bobble | `c64-bubble-bobble` | `#38D9FF` |
 | Turrican | `c64-turrican` | `#FF6B00` |
@@ -25,7 +26,7 @@ ships scenes, and scene packs are installed separately.
 
 ![Preview](preview-sheet.png)
 
-The wallpapers are 2048x2048 JPEGs with the 3:4 artwork scaled to 1536x2048 and centered, with the left and right edges extended so the full artwork shows uncropped on the 480x640 display. Jumpman is scaled with nearest-neighbour sampling and centered on pure black side strips so its pixel art stays sharp. The classic Beach-Head captures are also scaled with nearest-neighbour sampling, centered on solid side strips in the colour of their dark surround.
+The wallpapers are 2048x2048 JPEGs with the 3:4 artwork scaled to 1536x2048 and centered, with the left and right edges extended so the full artwork shows uncropped on the 480x640 display. Jumpman is scaled with nearest-neighbour sampling and centered on pure black side strips so its pixel art stays sharp. The classic Beach-Head and Boulder Dash captures are also scaled with nearest-neighbour sampling, centered on solid side strips in the colour of their dark surround.
 
 ## Compatibility
 
@@ -49,20 +50,20 @@ The wallpapers are 2048x2048 JPEGs with the 3:4 artwork scaled to 1536x2048 and 
 Open [CallRack](https://github.com/72ka/CallRack), go to the **Ambiences**
 category and install **C64 Games Ambiences** (once the pack is listed there). The package ships a hidden marker
 (`/usr/share/applications/ambience-c64-games.desktop`, `NoDisplay=true`) with
-`X-CallRack-Version=1.1.0`, so CallRack can detect the installed version
+`X-CallRack-Version=1.2.0`, so CallRack can detect the installed version
 and offer updates without adding a home-screen icon.
 
 ### Manual install over SSH
 
-Download `ambience-c64-games-1.1.0-1.noarch.rpm` from the
+Download `ambience-c64-games-1.2.0-1.noarch.rpm` from the
 [latest release](https://github.com/raishey/ambience-c64-games/releases/latest), copy it to
 the device and install it:
 
 ```bash
-scp ambience-c64-games-1.1.0-1.noarch.rpm defaultuser@<device-ip>:/tmp/
-ssh defaultuser@<device-ip> "pkcon -y install-local /tmp/ambience-c64-games-1.1.0-1.noarch.rpm"
+scp ambience-c64-games-1.2.0-1.noarch.rpm defaultuser@<device-ip>:/tmp/
+ssh defaultuser@<device-ip> "pkcon -y install-local /tmp/ambience-c64-games-1.2.0-1.noarch.rpm"
 # or, as root on the device:
-#   devel-su rpm -Uvh /tmp/ambience-c64-games-1.1.0-1.noarch.rpm
+#   devel-su rpm -Uvh /tmp/ambience-c64-games-1.2.0-1.noarch.rpm
 ```
 
 Remove it with `pkcon -y remove ambience-c64-games`.
@@ -72,7 +73,7 @@ Remove it with `pkcon -y remove ambience-c64-games`.
 ```bash
 TOP=$(mktemp -d)
 rpmbuild -bb --define "_topdir $TOP" --buildroot "$TOP/BUILDROOT" --build-in-place rpm/ambience-c64-games.spec
-ls $TOP/RPMS/noarch/    # ambience-c64-games-1.1.0-1.noarch.rpm
+ls $TOP/RPMS/noarch/    # ambience-c64-games-1.2.0-1.noarch.rpm
 ```
 
 `generate_c64_games_pack.py` regenerates the wallpapers, `.ambience` metadata and preview sheet
@@ -87,7 +88,7 @@ ambience-c64-games.desktop  hidden CallRack version marker (installed to /usr/sh
 rpm/ambience-c64-games.spec noarch RPM spec
 ambiences/<slug>/           <slug>.ambience + images/<slug>.jpg (2048x2048)
 generate_c64_games_pack.py
-preview-sheet.png           contact sheet of the 11 ambiences
+preview-sheet.png           contact sheet of the 12 ambiences
 store-screenshots/          480x640 CallRack store previews (not installed by the RPM)
 ```
 
