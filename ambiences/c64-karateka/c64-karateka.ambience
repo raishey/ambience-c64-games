@@ -1,0 +1,16 @@
+{
+    "displayName": "Karateka",
+    "wallpaper": "c64-karateka.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFD7CDD6",
+    "secondaryHighlightColor": "#FF9B949A",
+    "highlightBackgroundColor": "#FF5B575D",
+    "highlightDimmerColor": "#FF3E3B3F",
+    "overlayBackgroundColor": "#FF020205",
+    "backgroundGlowColor": "#FF777278",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T15:40:00"
+}

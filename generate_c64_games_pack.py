@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 21 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 23 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -47,6 +47,11 @@ Takes the 21 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Raid over Moscow (C64) (v1.7.0): classic C64 capture, nearest-neighbour
   scaling, centered on solid side strips in the colour of its dark surround
   (its top-left pixel), like the classic Pitstop capture.
+- Karateka (v1.8.0): modern retro scene, same Lanczos + mirrored, softened
+  side strips as scenes 1-6.
+- Karateka (C64) (v1.8.0): classic C64 capture, nearest-neighbour scaling,
+  centered on solid side strips in the colour of its dark surround (its
+  top-left pixel), like the classic Raid over Moscow capture.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -89,6 +94,8 @@ THEMES = [
     dict(slug="c64-pitstop-classic", displayName="Pitstop (C64)", src="pitstop/01-pitstop-classic.png", hl="#D0DC71", pixel=True, sides="corner", ts="2026-12-25T15:20:00"),
     dict(slug="c64-raid-over-moscow", displayName="Raid over Moscow", src="raid-over-moscow/02-raid-over-moscow-modern.png", hl="#D0BE68", ts="2026-12-25T15:30:00"),
     dict(slug="c64-raid-over-moscow-classic", displayName="Raid over Moscow (C64)", src="raid-over-moscow/01-raid-over-moscow-classic.png", hl="#3931A5", pixel=True, sides="corner", ts="2026-12-25T15:30:00"),
+    dict(slug="c64-karateka", displayName="Karateka", src="karateka/02-karateka-modern.png", hl="#D7CDD6", ts="2026-12-25T15:40:00"),
+    dict(slug="c64-karateka-classic", displayName="Karateka (C64)", src="karateka/01-karateka-classic.png", hl="#7F7DF4", pixel=True, sides="corner", ts="2026-12-25T15:40:00"),
 ]
 
 
