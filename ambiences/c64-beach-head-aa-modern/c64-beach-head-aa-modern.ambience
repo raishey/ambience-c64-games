@@ -1,0 +1,16 @@
+{
+    "displayName": "Beach-Head: Air Attack",
+    "wallpaper": "c64-beach-head-aa-modern.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FF00E5FF",
+    "secondaryHighlightColor": "#FF00A5B8",
+    "highlightBackgroundColor": "#FF016374",
+    "highlightDimmerColor": "#FF024453",
+    "overlayBackgroundColor": "#FF020510",
+    "backgroundGlowColor": "#FF018093",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T09:30:00"
+}

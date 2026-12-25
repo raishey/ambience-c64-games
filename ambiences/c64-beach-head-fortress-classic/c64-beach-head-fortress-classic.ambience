@@ -1,0 +1,16 @@
+{
+    "displayName": "Beach-Head: Fortress (C64)",
+    "wallpaper": "c64-beach-head-fortress-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFD5DF7C",
+    "secondaryHighlightColor": "#FF99A159",
+    "highlightBackgroundColor": "#FF5C5F35",
+    "highlightDimmerColor": "#FF3E4024",
+    "overlayBackgroundColor": "#FF040302",
+    "backgroundGlowColor": "#FF777C45",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T09:30:00"
+}

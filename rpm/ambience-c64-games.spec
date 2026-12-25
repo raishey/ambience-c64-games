@@ -1,5 +1,5 @@
 Name:       ambience-c64-games
-Version:    1.0.0
+Version:    1.1.0
 Release:    1
 Summary:    C64 Games ambience pack for Sailfish OS (Callback 8020)
 License:    MIT
@@ -7,7 +7,7 @@ BuildArch:  noarch
 URL:        https://github.com/raishey/ambience-c64-games
 
 %description
-C64 Games ambience pack: 7 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Bruce Lee, Bubble Bobble, Turrican, Jumpman).
+C64 Games ambience pack: 11 Sailfish OS ambiences inspired by iconic Commodore 64 games (Impossible Mission, The Last Ninja, Boulder Dash, Bruce Lee, Bubble Bobble, Turrican, Jumpman, and Beach-Head Air Attack and Fortress in both classic C64 and modern retro versions).
 Pure data, self-contained, no extra dependencies. Installs the ambience
 bundles to /usr/share/ambience/ and a hidden CallRack version marker to
 /usr/share/applications/ambience-c64-games.desktop (NoDisplay=true, no launcher icon).
@@ -31,6 +31,10 @@ systemctl-user restart ambienced.service || :
 /usr/share/applications/ambience-c64-games.desktop
 
 %changelog
+* Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.1.0-1
+- Add 4 Beach-Head ambiences: Beach-Head: Air Attack (C64), Beach-Head: Fortress (C64), Beach-Head: Air Attack, Beach-Head: Fortress (11 ambiences total).
+- Bump hidden CallRack version marker X-CallRack-Version to 1.1.0.
+
 * Fri Dec 25 2026 Steve Hebert <steve.hebert@gmail.com> - 1.0.0-1
 - Initial release: C64 Games ambience pack (7 ambiences).
 - Add hidden CallRack version marker /usr/share/applications/ambience-c64-games.desktop (NoDisplay=true, X-CallRack-Version=1.0.0).

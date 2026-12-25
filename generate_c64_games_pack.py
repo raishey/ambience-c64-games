@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 7 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 11 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -14,6 +14,11 @@ Takes the 7 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Scene 7 (Jumpman): nearest-neighbour scaling to keep the 1983 C64 pixel art
   razor sharp, centered on pure #000000 side strips (the artwork background
   is pure black).
+- Scenes 8-9 (Beach-Head classic C64 captures): nearest-neighbour scaling to
+  keep the 1983 C64 pixel art crisp, centered on solid side strips in the
+  colour of the image's dark surround (its top-left pixel).
+- Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
+  softened side strips as scenes 1-6.
 
 Usage: python3 generate_c64_games_pack.py [SOURCE_DIR]
 """
@@ -40,6 +45,10 @@ THEMES = [
     dict(slug="c64-bubble-bobble", displayName="Bubble Bobble", src="05-bubble-bobble.png", hl="#38D9FF"),
     dict(slug="c64-turrican", displayName="Turrican", src="06-turrican.png", hl="#FF6B00"),
     dict(slug="c64-jumpman", displayName="Jumpman", src="07-jumpman-c64.png", hl="#66CC33", pixel=True),
+    dict(slug="c64-beach-head-aa-classic", displayName="Beach-Head: Air Attack (C64)", src="beach-head/01-beach-head-anti-aircraft.png", hl="#84C5CC", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
+    dict(slug="c64-beach-head-fortress-classic", displayName="Beach-Head: Fortress (C64)", src="beach-head/04-beach-head-fortress.png", hl="#D5DF7C", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
+    dict(slug="c64-beach-head-aa-modern", displayName="Beach-Head: Air Attack", src="beach-head/01b-beach-head-anti-aircraft-modern.png", hl="#00E5FF", ts="2026-12-25T09:30:00"),
+    dict(slug="c64-beach-head-fortress-modern", displayName="Beach-Head: Fortress", src="beach-head/04b-beach-head-fortress-modern.png", hl="#FF9F1C", ts="2026-12-25T09:30:00"),
 ]
 
 
@@ -89,9 +98,9 @@ def extend_sides(art):
     return out
 
 
-def black_sides(art_img):
-    """Center a SAFE_W x SIZE image on a pure black 2048x2048 canvas."""
-    out = Image.new("RGB", (SIZE, SIZE), (0, 0, 0))
+def black_sides(art_img, color=(0, 0, 0)):
+    """Center a SAFE_W x SIZE image on a solid-colour 2048x2048 canvas."""
+    out = Image.new("RGB", (SIZE, SIZE), tuple(color))
     out.paste(art_img, (SIDE, 0))
     return out
 
@@ -146,7 +155,10 @@ def main():
         assert src.size == (864, 1152), (slug, src.size)
         if t.get("pixel"):
             art_img = src.resize((SAFE_W, SIZE), Image.NEAREST)
-            full_img = black_sides(art_img)
+            if t.get("sides") == "corner":
+                full_img = black_sides(art_img, src.getpixel((0, 0)))
+            else:
+                full_img = black_sides(art_img)
         else:
             art_img = src.resize((SAFE_W, SIZE), Image.LANCZOS)
             full = extend_sides(np.asarray(art_img, dtype=np.float32))
@@ -172,7 +184,7 @@ def main():
             "colorScheme": "lightondark",
             "favorite": True,
             "version": 3,
-            "timestamp": TS,
+            "timestamp": t.get("ts", TS),
         }
         with open(os.path.join(d, f"{slug}.ambience"), "w", encoding="utf-8") as f:
             json.dump(meta, f, indent=4, ensure_ascii=False)
