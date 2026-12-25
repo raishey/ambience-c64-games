@@ -1,0 +1,16 @@
+{
+    "displayName": "Fort Apocalypse (C64)",
+    "wallpaper": "c64-fort-apocalypse-classic.jpg",
+    "primaryColor": "#FFFFFFFF",
+    "secondaryColor": "#B0FFFFFF",
+    "highlightColor": "#FFA397FF",
+    "secondaryHighlightColor": "#FF756DB8",
+    "highlightBackgroundColor": "#FF47446E",
+    "highlightDimmerColor": "#FF312F4B",
+    "overlayBackgroundColor": "#FF050705",
+    "backgroundGlowColor": "#FF5C568E",
+    "colorScheme": "lightondark",
+    "favorite": true,
+    "version": 3,
+    "timestamp": "2026-12-25T14:40:00"
+}

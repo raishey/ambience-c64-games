@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 """Build the C64 Games ambience pack.
 
-Takes the 13 selected 3:4 (864x1152) C64 game scene images, scales each to
+Takes the 15 selected 3:4 (864x1152) C64 game scene images, scales each to
 1536x2048 and centers it on a 2048x2048 canvas.
 
 - Scenes 1-6 (painted scenes): Lanczos scaling, with the left/right edges
@@ -27,6 +27,11 @@ Takes the 13 selected 3:4 (864x1152) C64 game scene images, scales each to
 - Bruce Lee (C64) (v1.3.0): classic C64 capture, nearest-neighbour scaling,
   centered on solid side strips in the colour of its dark surround (its
   top-left pixel), like the classic Boulder Dash capture.
+- Fort Apocalypse (v1.4.0): modern retro scene, same Lanczos + mirrored,
+  softened side strips as scenes 1-6.
+- Fort Apocalypse (C64) (v1.4.0): classic C64 capture, nearest-neighbour
+  scaling, centered on solid side strips in the colour of its dark surround
+  (its top-left pixel), like the classic Bruce Lee capture.
 - Scenes 10-11 (Beach-Head modern retro versions): same Lanczos + mirrored,
   softened side strips as scenes 1-6.
 
@@ -61,6 +66,8 @@ THEMES = [
     dict(slug="c64-beach-head-fortress-classic", displayName="Beach-Head: Fortress (C64)", src="beach-head/04-beach-head-fortress.png", hl="#D5DF7C", pixel=True, sides="corner", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-aa-modern", displayName="Beach-Head: Air Attack", src="beach-head/01b-beach-head-anti-aircraft-modern.png", hl="#00E5FF", ts="2026-12-25T09:30:00"),
     dict(slug="c64-beach-head-fortress-modern", displayName="Beach-Head: Fortress", src="beach-head/04b-beach-head-fortress-modern.png", hl="#FF9F1C", ts="2026-12-25T09:30:00"),
+    dict(slug="c64-fort-apocalypse", displayName="Fort Apocalypse", src="fort-apocalypse/02-fort-apocalypse-modern.png", hl="#B79BE0", ts="2026-12-25T14:40:00"),
+    dict(slug="c64-fort-apocalypse-classic", displayName="Fort Apocalypse (C64)", src="fort-apocalypse/01-fort-apocalypse-classic.png", hl="#A397FF", pixel=True, sides="corner", ts="2026-12-25T14:40:00"),
 ]
 
 
